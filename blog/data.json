@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "使用纯 CSS 实现响应式卡片布局",
+    "summary": "本文介绍如何在不借助任何框架的情况下，用 CSS Grid 和 Flexbox 构建一套自适应的卡片布局系统，适配从手机到桌面所有屏幕尺寸。",
+    "content": "<p>在现代前端开发中，响应式布局已是标配。而卡片（Card）作为一种通用内容容器，几乎出现在每个网站中。</p><p>本文使用 <strong>CSS Grid</strong> 定义网格轨道，结合 <code>minmax()</code> 和 <code>auto-fill</code> 让卡片数量自动适应容器宽度。内层使用 Flexbox 处理卡片头部、正文和底部的纵向排列，保证每张卡片高度一致。</p><p>关键代码片段：</p><pre><code>.grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));\n  gap: 1.5rem;\n}</code></pre><p>搭配 <code>clamp()</code> 控制字号，无需一条媒体查询也能实现流畅缩放。最终效果在 iPhone SE 到 4K 显示器上均表现良好。</p>",
+    "date": "2025-12-10"
+  },
+  {
+    "id": 2,
+    "title": "JavaScript 异步编程：从回调到 async/await",
+    "summary": "梳理 JavaScript 异步编程的演进史，通过具体例子对比回调函数、Promise 和 async/await 三种写法，帮你写出更清晰的异步代码。",
+    "content": "<p>JavaScript 的单线程特性决定了异步编程是每个开发者必须掌握的技能。从最早的回调地狱，到 Promise 链式调用，再到如今几乎成为标准的 async/await，每一次演进都在降低认知负担。</p><h3>回调函数</h3><p>回调是最朴素的异步处理方式，但多层嵌套会让代码迅速变成倒三角结构，难以维护。</p><h3>Promise</h3><p>Promise 将异步操作抽象为三种状态：pending、fulfilled、rejected。通过 <code>.then()</code> 和 <code>.catch()</code> 组织流程，代码从横向嵌套变为纵向链式。</p><h3>async/await</h3><p>async/await 是 Promise 的语法糖，它让异步代码看起来几乎和同步代码一样。用 <code>try/catch</code> 统一处理错误，配合 Promise.all 还能优雅地处理并发。</p>",
+    "date": "2025-11-22"
+  },
+  {
+    "id": 3,
+    "title": "关于软件工程中的「技术债务」",
+    "summary": "技术债务不只是写烂代码的后果，更是一种需要理性管理的工程策略。本文讨论如何识别、量化并在合适时机偿还技术债务。",
+    "content": "<p>技术债务（Technical Debt）这个概念由 Ward Cunningham 提出，它用金融债务作类比：今天图快写下的权宜代码，未来需要花额外时间修正，多出来的时间就是利息。</p><p>关键在于，并非所有技术债务都要避免。<strong>战略性债务</strong>——比如为了验证产品市场匹配而快速上线——往往是合理的。真正危险的是<strong>无意中积累的、从未被记录的债务</strong>。</p><p>建议团队维护一份轻量的「债务清单」，每次迭代评估一到两项高优先级债务进行偿还。偿还方式不一定是重写，也可能是重构、加测试、补充文档，甚至只是决定不再扩展某个模块。</p>",
+    "date": "2025-10-05"
+  },
+  {
+    "id": 4,
+    "title": "写给自己的 Git 工作流备忘",
+    "summary": "一套简洁实用的 Git 分支管理与提交规范，适合个人项目和三五人小团队参考。",
+    "content": "<p>Git 工作流没有银弹，但一套一致的约定能省去大量沟通成本。以下是我个人项目和三人小团队中验证过的方案。</p><h3>分支策略</h3><ul><li><code>main</code> —— 稳定分支，永远可部署</li><li><code>dev</code> —— 集成分支，日常开发的基础</li><li><code>feat/xxx</code> —— 功能分支，从 dev 拉出，合并回 dev</li><li><code>fix/xxx</code> —— 修复分支</li></ul><h3>提交规范</h3><p>使用 Conventional Commits 格式：<code>feat:</code>、<code>fix:</code>、<code>refactor:</code>、<code>docs:</code>、<code>chore:</code>。提交信息用英文简要描述做了什么，正文可选补充原因。</p><p>合并到 main 前执行 rebase 保持历史线性，但绝不对已推送的公共分支做 rebase。</p>",
+    "date": "2025-09-18"
+  }
+]

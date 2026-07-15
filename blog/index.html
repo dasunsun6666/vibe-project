@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的博客</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="logo" data-nav="home">我的博客</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="切换菜单">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" data-nav="home" class="active">首页</a></li>
+        <li><a href="#" data-nav="articles">文章</a></li>
+        <li><a href="#" data-nav="about">关于我</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container" id="app">
+
+    <!-- Home View -->
+    <section id="view-home">
+      <div class="page-header">
+        <h1>随笔小记</h1>
+        <p>记录技术思考与日常心得</p>
+      </div>
+      <div id="article-list" class="article-list">
+        <div class="loading-state">加载中\u2026</div>
+      </div>
+    </section>
+
+    <!-- Article Detail View -->
+    <section id="view-detail" class="hidden">
+      <div id="article-detail" class="article-detail">
+        <button class="back-link" id="back-btn">\u2190 返回文章列表</button>
+        <div class="meta" id="detail-meta"></div>
+        <h1 id="detail-title"></h1>
+        <div class="content" id="detail-content"></div>
+      </div>
+    </section>
+
+    <!-- About View -->
+    <section id="view-about" class="hidden">
+      <div class="about-wrapper">
+        <div class="about-page">
+          <h1>关于我</h1>
+          <p>一名热爱技术的软件工程师，专注于 Web 前端开发和用户体验优化。</p>
+          <p>工作之余喜欢写写博客，记录学习过程中的思考和心得。相信好的技术文章应该像好的代码一样\u2014\u2014清晰、简洁、有逻辑。</p>
+          <p>这个博客使用纯 HTML + CSS + JavaScript 构建，所有源码均可部署在任何静态托管平台上。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2025 我的博客 &middot; Built with HTML, CSS &amp; JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

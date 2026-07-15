@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\RunLiveServer]
+@="在此处打开 Live Server"
+"Icon"="C:\\Users\\Toby\\vibe项目\\blog\\start.bat,0"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\RunLiveServer\command]
+@="cmd.exe /c \"cd /d \"%V\" && start \"\" http://127.0.0.1:5500/index.html && npx live-server --port=5500 --no-browser\""
